@@ -1,5 +1,5 @@
 import React ,{ useReducer } from "react";
-import "../Styles/AdminPanel.css"
+import "../Styles/AdminPanel2.css"
 import { type } from "@testing-library/user-event/dist/type";
 
 const userData=[
@@ -38,14 +38,14 @@ export const AdminPanel=()=>{
     const [state, dispatch]=useReducer(reducer, iniailState);
 
     const  filterUsers = userData.filter(user =>
-        user.name.toLocaleLowerCase().includes(state.filter.toLocaleLowerCase())
+        user.name.toLowerCase().includes(state.filter.toLowerCase())
 
     )
     .sort((a,b)=>{
-    const compare= a.name.toLocaleLowerCase(b.name);
+    const compare= a.name.localeCompare(b.name);
     return state.sort=== "asc" ? compare :compare
 })
-    const  startIdx = (state.currentPage-1) * state.itemPerPage;
+    const startIdx = (state.currentPage-1) * state.itemPerPage;
     const paginatedUsers = filterUsers.slice(startIdx, startIdx+state.itemPerPage);
     const totalPages = Math.ceil(filterUsers.length/state.itemPerPage);
 

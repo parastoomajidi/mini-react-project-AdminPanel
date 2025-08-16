@@ -1,9 +1,12 @@
 import { AdminPanel } from "../Components/AdminPanel"
 
 export const Home = ()=>{
-    return
-    <div>
+    return(
+        <div>
         <AdminPanel/>
+        
     </div>
+    )
+    
 
 }
