@@ -1,0 +1,67 @@
+.admin-panel{
+    max-width:700px;
+    margin: 40px auto;
+    font-family: sans-serif;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #fff;
+    background-color: #f9f9f9;
+
+}
+
+.admin-panel h2{
+    text-align: center;
+    margin-bottom: 20px;
+
+}
+
+.controls{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.controls buttons{
+    padding: 8px 12px;
+    font-size: 14px;
+    background-color: #4285f4;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+}
+
+table th, table td{
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+table th{
+    background-color: #f0f0f0;
+
+}
+.pagination{
+    margin-top: 20px;
+    text-align: center;
+}
+
+.pagination button{
+    padding: 6px 12px;
+    margin: 0 4px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.pagination button.activ{
+    background-color: #4285f4;
+}
+
